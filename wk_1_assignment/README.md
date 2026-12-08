@@ -7,8 +7,6 @@ A shopping program that lets customers select products and quantities, then calc
 
 - Variables and data types
 - User input
-- Conditional statements
-- While loops
 - String methods
 - Calculations and f-strings
 
